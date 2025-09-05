@@ -33,6 +33,7 @@ RUN chmod uga+x /usr/local/bin/install-php-extensions \
         redis \
         soap \
         ssh2 \
+        uv \
         xsl \
         yaml \
         zip \
