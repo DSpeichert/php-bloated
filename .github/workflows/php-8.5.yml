@@ -17,10 +17,13 @@ on:
     tags:
       - v*
 
+permissions:
+  contents: read
+  packages: write
+
 env:
   REGISTRY: ghcr.io
   IMAGE_NAME: ${{ github.repository }}/php-8.5
-
 jobs:
   push:
     runs-on: ubuntu-latest
