@@ -8,6 +8,8 @@ on:
   schedule:
     - cron: '0 13 * * 1'
 
+  workflow_dispatch:
+
   push:
     # Publish `master` as Docker `latest` image.
     branches:
